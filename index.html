@@ -1118,6 +1118,28 @@ body::before {
   transform: translateY(-2px);
 }
 
+  
+/* Featured JPark card, wedding rates and live currency converter */
+.jpark-featured{max-width:1050px;margin:34px auto 0;width:100%}
+.jpark-rates{width:100%;margin:18px 0 8px;padding:18px 16px;border:1px solid #c7a45d;background:rgba(255,255,255,.55);border-radius:4px}
+.jpark-rates h4{margin:0 0 8px;color:#641b2b;font:600 14px Cinzel,serif;letter-spacing:.04em}
+.jpark-rate-intro,.jpark-rate-note{font-size:15px;color:#60434a;line-height:1.5}
+.jpark-table-wrap{width:100%;overflow-x:auto;margin:12px 0}
+.jpark-rate-table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.35}
+.jpark-rate-table th,.jpark-rate-table td{padding:9px 8px;border-bottom:1px solid #d9c7a5;text-align:left;white-space:nowrap}
+.jpark-rate-table th{color:#641b2b;font:600 11px Cinzel,serif;letter-spacing:.02em}
+.jpark-rate-table td:nth-child(2),.jpark-rate-table s{color:#806d68}
+.jpark-rate-table .jpark-discount{color:#5a251e;font-weight:700}
+.jpark-converter{margin-top:18px;padding:17px 14px;border:1px solid #c7a45d;background:#fffaf0;border-radius:4px}
+.jpark-converter>p{font-size:15px;color:#60434a}
+.jpark-converter label{display:block;margin:12px 0 5px;color:#641b2b;font:600 11px Cinzel,serif;letter-spacing:.06em}
+.jpark-converter select{display:block;width:100%;max-width:520px;min-height:44px;padding:9px 10px;border:1px solid #bda77e;border-radius:3px;background:#fff;color:#29151a;font:16px "Cormorant Garamond",Georgia,serif}
+.jpark-conversion-result{margin-top:15px;padding:14px;background:#f1e5ca;border-left:3px solid #b58a3b;color:#5a2632}
+.jpark-conversion-result span,.jpark-conversion-result small{display:block;font-size:14px}
+.jpark-conversion-result strong{display:block;margin:4px 0;color:#641b2b;font:600 26px Cinzel,serif;overflow-wrap:anywhere}
+.jpark-conversion-result small{color:#705b50}
+@media(max-width:520px){.jpark-featured{padding:20px}.jpark-rates{padding:14px 10px}.jpark-rate-table{font-size:12px}.jpark-rate-table th{font-size:9px}.jpark-rate-table th,.jpark-rate-table td{padding:7px 5px}}
+
   </style>
 </head>
 <body>
@@ -1467,20 +1489,65 @@ body::before {
             data-sk="Tu je niekoľko možností ubytovania v blízkosti miesta našej svadby, ktoré vám pomôžu naplánovať si pobyt.">Here are some accommodation options near our wedding venue to help you plan your stay.</span>
     </p>
 
-    <div class="stay-grid">
-      <article class="stay-card">
-        <h3>JPark Island Resort &amp; Waterpark</h3>
-        <p><span data-en="Our wedding venue. Stay where our celebration takes place."
-                 data-sk="Miesto našej svadby. Ubytujte sa priamo v rezorte, kde sa uskutoční naša oslava.">Our wedding venue. Stay where our celebration takes place.</span></p>
-        <p class="stay-distance"><span data-en="Distance: 0 km — at the venue"
-                                       data-sk="Vzdialenosť: 0 km — priamo na mieste">Distance: 0 km — at the venue</span></p>
-        
-<p class="stay-link">Reservations: <a href="mailto:rsvn@jparkislandresort.com">rsvn@jparkislandresort.com</a></p>
+    <article class="stay-card jpark-featured">
+      <h3>JPark Island Resort &amp; Waterpark</h3>
+      <p><span data-en="Our wedding venue. Stay where our celebration takes place." data-sk="Miesto našej svadby. Ubytujte sa priamo v rezorte, kde sa uskutoční naša oslava.">Our wedding venue. Stay where our celebration takes place.</span></p>
+      <p class="stay-distance"><span data-en="Distance: 0 km — at the venue" data-sk="Vzdialenosť: 0 km — priamo na mieste">Distance: 0 km — at the venue</span></p>
 
-        <a class="stay-link" href="https://www.google.com/search?q=JPark+Island+Resort+official+booking" target="_blank" rel="noopener noreferrer"><span data-en="VIEW BOOKING OPTIONS ↗" data-sk="MOŽNOSTI REZERVÁCIE ↗">VIEW BOOKING OPTIONS ↗</span></a>
-      </article>
+      <div class="jpark-rates" id="jpark-rates">
+        <h4><span data-en="Exclusive Wedding Guest Rates" data-sk="Exkluzívne ceny pre svadobných hostí">Exclusive Wedding Guest Rates</span></h4>
+        <p class="jpark-rate-intro"><span data-en="Enjoy these special corporate rates during our wedding period in May 2027." data-sk="Využite tieto špeciálne firemné ceny počas nášho svadobného obdobia v máji 2027.">Enjoy these special corporate rates during our wedding period in May 2027.</span></p>
+        <div class="jpark-table-wrap">
+          <table class="jpark-rate-table">
+            <thead><tr><th><span data-en="Room type" data-sk="Typ izby">Room type</span></th><th><span data-en="Regular rate" data-sk="Bežná cena">Regular rate</span></th><th><span data-en="Wedding guest rate" data-sk="Cena pre svadobných hostí">Wedding guest rate</span></th></tr></thead>
+            <tbody>
+              <tr><td>Deluxe</td><td><s>₱16,000</s></td><td class="jpark-discount">₱7,600</td></tr>
+              <tr><td>Deluxe Ocean View</td><td><s>₱19,000</s></td><td class="jpark-discount">₱8,400</td></tr>
+              <tr><td>Premier</td><td><s>₱17,000</s></td><td class="jpark-discount">₱8,600</td></tr>
+              <tr><td>Premier Ocean View</td><td><s>₱20,000</s></td><td class="jpark-discount">₱9,500</td></tr>
+              <tr><td>Mactan Suite</td><td><s>₱22,000</s></td><td class="jpark-discount">₱9,200</td></tr>
+              <tr><td>Mactan Suite Ocean View</td><td><s>₱25,000</s></td><td class="jpark-discount">₱10,000</td></tr>
+              <tr><td>Mountain Suite</td><td><s>₱23,000</s></td><td class="jpark-discount">₱10,400</td></tr>
+              <tr><td>Ocean Suite</td><td><s>₱26,000</s></td><td class="jpark-discount">₱11,300</td></tr>
+              <tr><td>Cebu Suite</td><td><s>₱28,000</s></td><td class="jpark-discount">₱14,700</td></tr>
+              <tr><td>Cebu Suite Ocean View</td><td><s>₱31,000</s></td><td class="jpark-discount">₱15,500</td></tr>
+              <tr><td>Patio Villa</td><td><s>₱25,000</s></td><td class="jpark-discount">₱15,300</td></tr>
+              <tr><td>Pool Villa</td><td><s>₱28,000</s></td><td class="jpark-discount">₱16,300</td></tr>
+              <tr><td>Pororo Suite</td><td><s>₱30,000</s></td><td class="jpark-discount">₱17,800</td></tr>
+              <tr><td>Pororo Suite Ocean View</td><td><s>₱33,000</s></td><td class="jpark-discount">₱18,800</td></tr>
+              <tr><td><span data-en="Extra person" data-sk="Ďalšia osoba">Extra person</span></td><td><s>₱3,000</s></td><td class="jpark-discount">₱2,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="jpark-rate-note"><span data-en="Rates are per room, per night, except the extra-person rate. Valid during the May 2027 wedding period. All bookings are subject to availability; early booking is encouraged." data-sk="Ceny sú za izbu a noc, okrem príplatku za ďalšiu osobu. Platí počas svadobného obdobia v máji 2027. Všetky rezervácie závisia od dostupnosti; odporúčame rezervovať včas.">Rates are per room, per night, except the extra-person rate. Valid during the May 2027 wedding period. All bookings are subject to availability; early booking is encouraged.</span></p>
 
-      <article class="stay-card">
+        <div class="jpark-converter">
+          <h4><span data-en="Currency Converter" data-sk="Prevodník mien">Currency Converter</span></h4>
+          <p><span data-en="Choose a room and see its wedding guest rate in another currency." data-sk="Vyberte si izbu a zobrazte cenu pre svadobných hostí v inej mene.">Choose a room and see its wedding guest rate in another currency.</span></p>
+          <label for="jpark-room"><span data-en="Room type" data-sk="Typ izby">Room type</span></label>
+          <select id="jpark-room">
+            <option value="7600">Deluxe</option><option value="8400">Deluxe Ocean View</option><option value="8600">Premier</option><option value="9500">Premier Ocean View</option>
+            <option value="9200">Mactan Suite</option><option value="10000">Mactan Suite Ocean View</option><option value="10400">Mountain Suite</option><option value="11300">Ocean Suite</option>
+            <option value="14700">Cebu Suite</option><option value="15500">Cebu Suite Ocean View</option><option value="15300">Patio Villa</option><option value="16300">Pool Villa</option>
+            <option value="17800">Pororo Suite</option><option value="18800">Pororo Suite Ocean View</option><option value="2000">Extra person</option>
+          </select>
+          <label for="jpark-currency"><span data-en="Convert to" data-sk="Prepočítať na">Convert to</span></label>
+          <select id="jpark-currency">
+            <option value="CHF">CHF — Swiss franc</option><option value="EUR">EUR — Euro</option><option value="USD">USD — US dollar</option><option value="GBP">GBP — British pound</option>
+            <option value="SGD">SGD — Singapore dollar</option><option value="AUD">AUD — Australian dollar</option><option value="CAD">CAD — Canadian dollar</option><option value="JPY">JPY — Japanese yen</option>
+          </select>
+          <div class="jpark-conversion-result" aria-live="polite">
+            <span data-en="Estimated converted amount" data-sk="Odhadovaná prepočítaná suma">Estimated converted amount</span>
+            <strong id="jpark-converted">Loading exchange rate…</strong><small id="jpark-rate-date"></small>
+          </div>
+          <p class="jpark-rate-note"><span data-en="For reference only. Exchange rates are indicative and may change. JPark charges in PHP; your bank or card provider may apply a different rate or fees." data-sk="Len na informačné účely. Výmenné kurzy sú orientačné a môžu sa meniť. JPark účtuje v PHP; vaša banka alebo poskytovateľ karty môže použiť iný kurz alebo poplatky.">For reference only. Exchange rates are indicative and may change. JPark charges in PHP; your bank or card provider may apply a different rate or fees.</span></p>
+        </div>
+      </div>
+      <p class="stay-link">Reservations: <a href="mailto:rsvn@jparkislandresort.com">rsvn@jparkislandresort.com</a></p>
+      <a class="stay-link" href="https://www.google.com/search?q=JPark+Island+Resort+official+booking" target="_blank" rel="noopener noreferrer"><span data-en="VIEW BOOKING OPTIONS ↗" data-sk="MOŽNOSTI REZERVÁCIE ↗">VIEW BOOKING OPTIONS ↗</span></a>
+    </article>
+
+    <div class="stay-grid">      <article class="stay-card">
         <h3>Tambuli Seaside Resort &amp; Spa</h3>
         <p><span data-en="A beautiful beachfront resort with pools. Compare prices with JPark for your dates."
                  data-sk="Krásny plážový rezort s bazénmi. Porovnajte ceny s JPark pre váš termín.">A beautiful beachfront resort with pools. Compare prices with JPark for your dates.</span></p>
@@ -1529,6 +1596,12 @@ body::before {
         <p class="stay-price"><span data-en="Estimated budget: ₱1,500–₱3,500/night"
                                    data-sk="Orientačný rozpočet: ₱1 500–₱3 500/noc">Estimated budget: ₱1,500–₱3,500/night</span></p>
         <a class="stay-link" href="https://www.google.com/search?q=Moon+House+at+Lorenz+Mactan+booking" target="_blank" rel="noopener noreferrer"><span data-en="VIEW BOOKING OPTIONS ↗" data-sk="MOŽNOSTI REZERVÁCIE ↗">VIEW BOOKING OPTIONS ↗</span></a>
+      </article>
+      <article class="stay-card">
+        <h3>1521 Mactan Resort</h3>
+        <p><span data-en="A relaxed beachfront resort with a private beach area and infinity pool." data-sk="Pokojný plážový rezort so súkromnou plážou a nekonečným bazénom.">A relaxed beachfront resort with a private beach area and infinity pool.</span></p>
+        <p class="stay-distance"><span data-en="Approx. 6 minutes by car from JPark" data-sk="Približne 6 minút autom od JPark">Approx. 6 minutes by car from JPark</span></p>
+        <a class="stay-link" href="https://www.google.com/search?q=1521+Mactan+Resort+booking" target="_blank" rel="noopener noreferrer"><span data-en="VIEW BOOKING OPTIONS ↗" data-sk="MOŽNOSTI REZERVÁCIE ↗">VIEW BOOKING OPTIONS ↗</span></a>
       </article>
     </div>
 
@@ -1722,6 +1795,48 @@ function setLanguage(lang) {
   });
 })();
 </script>
+
+<script>
+/* PHP currency converter using current reference rates */
+(function () {
+  const room = document.getElementById('jpark-room');
+  const currency = document.getElementById('jpark-currency');
+  const output = document.getElementById('jpark-converted');
+  const rateDate = document.getElementById('jpark-rate-date');
+  if (!room || !currency || !output || !rateDate) return;
+  let rates = {};
+  let updatedOn = '';
+  function showConversion() {
+    const code = currency.value;
+    const amount = Number(room.value);
+    if (!rates[code]) {
+      output.textContent = 'Exchange rate unavailable';
+      rateDate.textContent = 'Please try again later.';
+      return;
+    }
+    output.textContent = new Intl.NumberFormat('en', {style:'currency',currency:code,maximumFractionDigits:2}).format(amount * rates[code]);
+    rateDate.textContent = '₱' + amount.toLocaleString('en-PH') + ' · Reference rate dated ' + updatedOn;
+  }
+  async function loadRates() {
+    output.textContent = 'Loading exchange rate…';
+    try {
+      const response = await fetch('https://api.frankfurter.dev/v2/rates?base=PHP&quotes=CHF,EUR,USD,GBP,SGD,AUD,CAD,JPY');
+      if (!response.ok) throw new Error('Rate service unavailable');
+      const rows = await response.json();
+      rates = Object.fromEntries(rows.map(row => [row.quote, row.rate]));
+      updatedOn = rows.length ? rows[0].date : '';
+      showConversion();
+    } catch (error) {
+      output.textContent = 'Exchange rate temporarily unavailable';
+      rateDate.textContent = 'Please try again later. Room rates remain available in PHP above.';
+    }
+  }
+  room.addEventListener('change', showConversion);
+  currency.addEventListener('change', showConversion);
+  loadRates();
+})();
+</script>
+
 </body>
 </html>
   
